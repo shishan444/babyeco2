@@ -1,0 +1,7 @@
+# 敏感信息
+*.env
+.env.*
+credentials.*
+*.pem
+*.key
+*.secret.*
